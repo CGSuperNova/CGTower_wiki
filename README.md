@@ -10,4 +10,6 @@
 
 knowledge-base文件夹下的内容是为AI所准备的知识库
 
+各次整理与同步的变更记录见 [CHANGELOG.md](CHANGELOG.md)
+
 > 注意：当前wiki仍在编写中，目前并不是完整版
