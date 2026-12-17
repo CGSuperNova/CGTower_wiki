@@ -10,9 +10,9 @@
 
 | 文件夹 | 用途 | 格式 | 文件规模 |
 | --- | --- | --- | --- |
-| `knowledge-base/` | **给 AI 用的知识库**：面向检索重构，含 front matter、概要、术语别名、冲突与缺口标注 | Markdown（`.md`） | 31 篇 |
-| `Markdown/` | **展示给玩家的 Markdown 版**：忠实于 Wiki 原文，仅做语法统一 | Markdown（`.md`） | 27 篇 |
-| `MediaWiki/` | **展示给玩家的 MediaWiki 版**：可直接粘贴到 MediaWiki 站点 | MediaWiki（`.wiki`） | 27 篇 |
+| `knowledge-base/` | **给 AI 用的知识库**：面向检索重构，含 front matter、概要、术语别名、冲突与缺口标注 | Markdown（`.md`） | 32 篇 |
+| `Markdown/` | **展示给玩家的 Markdown 版**：忠实于 Wiki 原文，仅做语法统一 | Markdown（`.md`） | 28 篇 |
+| `MediaWiki/` | **展示给玩家的 MediaWiki 版**：可直接粘贴到 MediaWiki 站点 | MediaWiki（`.wiki`） | 28 篇 |
 
 每个玩法在 `Markdown/` 与 `MediaWiki/` 下各有一份，内容一致、格式不同；`knowledge-base/` 是独立的 AI 重构产物，不与之逐字对应。
 
